@@ -1,0 +1,22 @@
+{
+  "historical_units": 3455236,
+  "historical_estimated_revenue": 9178649.0,
+  "sku_count": 1437,
+  "store_count": 3,
+  "analysis_days": 365,
+  "core_sku_count": 436,
+  "core_revenue_share": 0.6862565845739842,
+  "growth_opportunity_count": 81,
+  "rationalization_candidate_count": 4,
+  "stable_niche_count": 239,
+  "high_value_volatile_count": 11,
+  "forecast_sku_count": 200,
+  "forecast_historical_revenue_share": 0.4946445822715759,
+  "winning_model": "Machine Learning",
+  "winning_wape": 0.365217666412744,
+  "machine_learning_wape": 0.365217666412744,
+  "best_baseline_wape": 0.4240446421460995,
+  "ml_improvement_vs_best_baseline": 0.13872826086336298,
+  "future_28d_units": 117231.95069511945,
+  "future_28d_estimated_revenue": 347793.90280200634
+}

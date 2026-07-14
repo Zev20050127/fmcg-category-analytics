@@ -1,0 +1,9 @@
+KPI,Value,display_format
+Total Units Sold,3455236.0,integer
+Estimated Revenue,9178649.0,currency
+Unique SKUs,1437.0,integer
+Stores,3.0,integer
+Average Selling Price,3.3257532119750977,currency
+Price Coverage,0.9943229012751705,percentage
+Calendar Days,365.0,integer
+Active Sales Days,365.0,integer

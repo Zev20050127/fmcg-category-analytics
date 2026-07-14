@@ -1,0 +1,4 @@
+state_id,store_id,forecast_units,forecast_units_rounded,estimated_forecast_revenue,forecast_skus,price_imputation_rate
+CA,CA_3,48389.39719711167,48372,140461.54089243978,200,0.0
+CA,CA_1,36484.989653861965,36510,111110.11651404682,200,0.0
+CA,CA_2,32357.563844145803,32333,96222.2453955197,200,0.0

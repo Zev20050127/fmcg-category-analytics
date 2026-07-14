@@ -1,0 +1,13 @@
+field,definition_cn,definition_en,type
+units_sold,历史实际销量,Historical units sold,Measure
+estimated_revenue,销量乘以售价得到的估算销售额，不代表利润,Units sold multiplied by selling price; not profit,Measure
+revenue_share,某对象估算销售额占分析范围总额的比例,Share of estimated revenue within the analysis scope,Measure
+abc_class,按累计估算销售额贡献划分的A/B/C类别,ABC class based on cumulative estimated-revenue contribution,Dimension
+demand_cv,周销量标准差除以平均周销量，用于衡量需求波动,Weekly unit standard deviation divided by mean weekly units,Measure
+active_week_rate,存在销量的周数占全部分析周数的比例,Share of analysed weeks with positive unit sales,Measure
+xyz_class,按需求波动和活跃周比例划分的X/Y/Z类别,XYZ demand-stability class,Dimension
+decision_label,基于ABC、XYZ、近期趋势和零销量率生成的商品建议标签,"Assortment decision label based on contribution, stability and recent trend",Dimension
+WAPE,绝对预测误差总和除以实际销量总和,Sum of absolute forecast errors divided by total actual units,Measure
+forecast_units,最佳回测模型生成的未来预测销量,Future unit forecast from the best backtested model,Measure
+estimated_forecast_revenue,预测销量乘以未来售价得到的估算销售额,Forecast units multiplied by future selling price,Measure
+promotion_proxy_flag,由活动日或SNAP标记形成的代理变量，不代表真实促销,Event/SNAP proxy indicator; not a confirmed retailer promotion,Dimension
